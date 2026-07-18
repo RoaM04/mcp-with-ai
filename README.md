@@ -1,12 +1,23 @@
 # MCP With AI
 
-Welcome to my repository for the **Building an MCP for an AI Engine** program at **NextFlows Academy**.
+This repository contains my work for the **Building an MCP for an AI Engine** program at **NextFlows Academy**.
 
-This repository contains the work I complete throughout the training, including assignments, practice, and projects.
+## About
 
-## Name
-Roa Makhtoob
+This repository is used to store my assignments, practice exercises, notes, and projects completed throughout the training.
+
+## Getting Started
+
+1. Clone the repository.
+2. Open the repository in your preferred code editor.
+3. Follow the instructions provided for each assignment or project.
 
 ## Academy
 
+NextFlows Academy
+
 https://nextflows.ai/
+
+## Name
+
+Roa Makhtoob
